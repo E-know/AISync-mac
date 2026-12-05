@@ -11,7 +11,7 @@ AISync는 Codex와 Claude Code를 지원하는 독립 프로젝트입니다.
 
 ## 설치
 
-macOS 26 이상이 필요합니다. [GitHub Releases](https://github.com/E-know/AISync-mac/releases)에서 DMG를 다운로드하고, 열어서 AISync를 응용 프로그램 폴더에 복사한 뒤 실행합니다. 배포본은 Intel과 Apple Silicon을 지원합니다.
+최신 배포본은 Apple Silicon Mac과 macOS 26 이상이 필요합니다. [GitHub Releases](https://github.com/E-know/AISync-mac/releases/latest)에서 DMG를 다운로드하고, 열어서 AISync를 응용 프로그램 폴더에 복사한 뒤 실행합니다.
 
 ## 개발
 

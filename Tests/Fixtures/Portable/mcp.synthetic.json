@@ -1,0 +1,20 @@
+{
+  "fixtureOnly": true,
+  "provider": "claude",
+  "servers": {
+    "example": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "example"
+      ],
+      "localBindings": {
+        "env.TOKEN": "example-token"
+      }
+    }
+  },
+  "blocked": {
+    "future": "Unknown MCP field futureOption prevents complete restore"
+  }
+}

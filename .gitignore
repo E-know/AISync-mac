@@ -1,0 +1,10 @@
+.DS_Store
+.build/
+DerivedData/
+Derived/
+*.xcworkspace/
+*.xcodeproj/
+*.xcresult/
+Tuist/.build/
+.superpowers/
+/docs/

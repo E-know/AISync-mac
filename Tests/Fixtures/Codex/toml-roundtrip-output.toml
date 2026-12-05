@@ -1,0 +1,18 @@
+model = 'example'
+multiline = '''line one
+line two
+'''
+'quoted.key' = 'literal dot'
+unknown = { integer = 9223372036854775807, keep = true }
+
+[mcp_servers.'quoted.server']
+args = [ '-y', 'example' ]
+command = 'uvx'
+unknown_option = { nested = [ 1, 2, 3 ] }
+
+    [mcp_servers.'quoted.server'.env]
+    SECRET = 'DUMMY_DESTINATION_SECRET'
+
+[unrelated]
+local_date = 2026-11-02
+when = 2026-11-02T01:02:03Z

@@ -1,0 +1,43 @@
+{
+  "mcpServers": {
+    "example": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "example"
+      ],
+      "env": {
+        "TOKEN": "DUMMY_DESTINATION_SECRET"
+      }
+    },
+    "future": {
+      "type": "http",
+      "url": "https://example.invalid/mcp",
+      "futureOption": {
+        "mustPreserve": true
+      }
+    }
+  },
+  "projects": {
+    "/Users/example/project": {
+      "hasTrustDialogAccepted": true,
+      "mcpServers": {
+        "project-only": {
+          "type": "http",
+          "url": "https://example.invalid/project"
+        }
+      }
+    }
+  },
+  "oauthAccount": {
+    "accountUuid": "DUMMY_ACCOUNT_LOCAL_ONLY"
+  },
+  "unknownSetting": {
+    "keep": [
+      1,
+      true,
+      "value"
+    ]
+  }
+}

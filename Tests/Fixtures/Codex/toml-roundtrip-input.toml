@@ -1,0 +1,17 @@
+# TOP_COMMENT
+model = "example"
+unknown = { keep = true, integer = 9223372036854775807 }
+multiline = """
+line one
+line two
+"""
+"quoted.key" = "literal dot"
+[mcp_servers."quoted.server"]
+command = "npx"
+args = ["-y", "example"] # INLINE_COMMENT
+unknown_option = { nested = [1, 2, 3] }
+[mcp_servers."quoted.server".env]
+SECRET = "DUMMY_DESTINATION_SECRET"
+[unrelated]
+when = 2026-11-02T01:02:03Z
+local_date = 2026-11-02
